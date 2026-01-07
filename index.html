@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold text-warning" href="#">
+          <i class="fa-solid fa-globe me-2"></i>Gulf Tourism
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a
+                class="nav-link active text-light"
+                aria-current="page"
+                href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active text-light" href="#destination"
+                >Destination</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active text-light" href="#experience"
+                >Experience</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active text-light" href="#about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active text-light" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="hero-content text-center">
+        <h1 class="hero-title">Explore the Beutiy of the Gulf</h1>
+        <p class="hero-subtitle">
+          Infrogettable travel experiences in the land of history and modernity
+        </p>
+        <button class="btn btn-sm btn-warning">Start Now</button>
+      </div>
+    </section>
+
+    <section id="adventages" class="adventages-section bg-light py-5">
+      <div class="container">
+        <h2 class="adventages-title text-center pb-5">
+          why Chose Gulf Tourism?
+        </h2>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="adventage-card">
+              <div class="adventage-icon">
+                <i class="fas fa-medal"></i>
+              </div>
+              <h3>World-Class Service</h3>
+              <p>
+                First-Class travel experiences that meet international standars
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="adventage-card">
+              <div class="adventage-icon">
+                <i class="fas fa-map-location-dot"></i>
+              </div>
+              <h3>Diverse Destinations</h3>
+              <p>Discover over 50 unique tourist destinations in the region</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="adventage-card">
+              <div class="adventage-icon">
+                <i class="fas fa-users"></i>
+              </div>
+              <h3>Expert Team</h3>
+              <p>
+                Professional guides speaking multiple languages with vast
+                experience
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="destinations-section py-5">
+      <div class="container">
+        <h2 class="destinations-title text-center pb-5">
+          Featured Destinations
+        </h2>
+        <div class="row">
+          <div class="col-md-6 col-lg-4">
+            <div class="destination-card">
+              <div
+                class="destination-image"
+                style="
+                  background-image: url('https://content.paulreiffer.com/wp-content/uploads/2019/11/Paul-Reiffer-Dubai-Photographic-Workshops-Landscape-Location-UAE-Freeway-Interchange-Burj-Khalifa-Road-Level-43-Rooftop-Skyscrapers-Night-Private-Luxury-All-Inclusive-Photo-500x333.jpg');
+                "
+              >
+                <div class="destination-overlay">
+                  <button class="btn btn-warning btn-sm" onclick="showModal('Dubai')">
+                    More
+                  </button>
+                </div>
+              </div>
+              <div class="destination-info">
+                <h4>Dubai - The City of Dreams</h4>
+                <p>
+                  Iconic skyscrapers, golden beaches, and world-class shopping
+                </p>
+                <div class="rating">
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star-half-alt text-warning"></i>
+                  <span>(4.8)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="destination-card">
+              <div
+                class="destination-image"
+                style="
+                  background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=400&fit=crop');
+                "
+              >
+                <div class="destination-overlay">
+                  <button class="btn btn-warning btn-sm" onclick="showModal('Abu Dhabi')">
+                    More
+                  </button>
+                </div>
+              </div>
+              <div class="destination-info">
+                <h4>Abu Dhabi - The Cultural Capital</h4>
+                <p>
+                  Historic landmarks, world art, and mesmerizing golden deserts
+                </p>
+                <div class="rating">
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star-half-alt text-warning"></i>
+                  <span>(4.9)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="destination-card">
+              <div
+                class="destination-image"
+                style="
+                  background-image: url('https://media.cntravellerme.com/photos/68a56935c8858163a9db3e8c/16:9/w_1920,c_limit/2198557562');
+                "
+              >
+                <div class="destination-overlay">
+                  <button class="btn btn-warning btn-sm" onclick="showModal('Riyadh')">
+                    More
+                  </button>
+                </div>
+              </div>
+              <div class="destination-info">
+                <h4>Riyadh - The Heart of the Kingdom</h4>
+                <p>
+                  Wonderful museums, world-class events, and a modern lifestyle
+                </p>
+                <div class="rating">
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star-half-alt text-warning"></i>
+                  <span>(4.7)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section class="Experiences py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center experiences-title pb-5">Available Experiences</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="experience-item">
+          <div class="experience-icon">
+            <i class="fa fa-sun"></i>
+          </div>
+          <h4>Desert Adventure</h4>
+          <p>Explore the golden sands with camels and stars above</p>
+          <span class="price">From 450 SAR</span>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="experience-item">
+          <div class="experience-icon">
+            <i class="fa fa-solid fa-water"></i>
+          </div>
+          <h4>Sea Adventures</h4>
+          <p>Dive and sail along the most beautiful Gulf coasts</p>
+          <span class="price">From 350 SAR</span>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="experience-item">
+          <div class="experience-icon">
+            <i class="fa fa-solid fa-gopuram"></i>
+          </div>
+          <h4>Historical Tour</h4>
+          <p>Visit ancient landmarks, museums, and royal palaces</p>
+          <span class="price">From 280 SAR</span>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="experience-item">
+          <div class="experience-icon">
+            <i class="fa fa-solid fa-city"></i>
+          </div>
+          <h4>Urban Tour</h4>
+          <p>Discover skyscrapers, shopping malls, and luxury restaurants</p>
+          <span class="price">From 200 SAR</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section Contact -->
+ <section id="contact" class="contact py-5">
+    <div class="container">
+        <h2 class="contact-title text-center pb-5">Contact Us</h2>
+        <div class="row">
+            <div class="col-lg-6">
+                <form id="contactForm">
+                    <div class="mb-3">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-control custom-input" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control custom-input" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Subject</label>
+                        <input type="text" class="form-control custom-input" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea rows="5" class="form-control custom-input" required></textarea>
+                    </div>
+                    <button type="submit" class="btn w-100 btn-send">Send Message</button>
+                </form>
+            </div>
+
+            <div>
+                <div>
+                    <div>
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <h5>Address</h5>
+                        <p>Gulf Tower, Riyadh, Saudi Arabia</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div>
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <h5>Phone</h5>
+                        <p>+966 11 123 4567</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div>
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h5>Email</h5>
+                        <p>info@gulftravel.com</p>
+                    </div>
+                </div>
+
+                <div>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modal -->
+    <div class="modal" id="modal">
+      <div class="modal-content">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+        <button class="btn btn-warning" onclick="closeModal()">Close</button>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
